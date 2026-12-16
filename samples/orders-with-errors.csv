@@ -1,0 +1,46 @@
+Order ID,Order Date,Customer Name,Item,Product Category,Qty,Total,Order Status,Notes
+IF-102172,2026-08-18,Ravi Davis,Linen Duvet Cover,Home & Living,1,$139.00,Completed,imported
+IF-102173,2026-08-19,Mateo Brown,Noise-Cancelling Headphones,Electronics,1,$237.15,Completed,imported
+IF-102174,2026-08-19,Elena Anderson,Daily SPF 50,Beauty,1,$26.00,Completed,imported
+IF-102175,2026-08-19,Benjamin Moore,Yoga Mat Pro,Sports,1,$72.00,Completed,imported
+IF-102176,2026-08-19,Kai Moore,Noise-Cancelling Headphones,Electronics,1,$279.00,Completed,imported
+IF-102177,2026-08-20,Olivia Sharma,Cast Iron Skillet,Home & Living,3,$177.00,Completed,imported
+IF-102178,2026-08-20,Elena Garcia,Mechanical Keyboard,Electronics,1,$149.00,Completed,imported
+IF-102179,2026-08-20,James Davis,Fragrance Discovery Set,Beauty,2,$130.00,Completed,imported
+IF-102180,2026-08-21,Liam Walker,Noise-Cancelling Headphones,Electronics,1,$279.00,Completed,imported
+IF-102181,2026-08-21,Chloe Lopez,Waterproof Shell Jacket,Apparel,1,$189.00,Completed,imported
+IF-102182,2026-08-21,Aisha Roberts,HEPA Air Purifier,Home & Living,2,$438.00,Completed,imported
+IF-102183,2026-08-22,Liam Williams,"27"" 4K Monitor",Electronics,1,$349.00,Completed,imported
+IF-102184,2026-08-22,Emma Allen,Fragrance Discovery Set,Beauty,1,$65.00,Completed,imported
+IF-102185,2026-08-22,Harper Sharma,Linen Duvet Cover,Home & Living,1,$139.00,Completed,imported
+IF-102186,2026-08-23,Isabella Smith,Vitamin C Serum,Beauty,1,$38.00,Completed,imported
+IF-102187,2026-08-23,Noah Green,HEPA Air Purifier,Home & Living,3,$657.00,Completed,imported
+IF-102188,2026-08-23,Elijah Taylor,Yoga Mat Pro,Sports,1,$72.00,Cancelled,imported
+IF-102189,2026-08-24,Ava Nelson,Hair Repair Mask,Beauty,1,$32.00,Completed,imported
+IF-102190,2026-08-24,Mia Campbell,The Analytics Playbook,Books,2,$70.00,Completed,imported
+IF-102191,2026-08-24,Aiden Mitchell,Yoga Mat Pro,Sports,1,$72.00,Completed,imported
+IF-102192,2026-08-25,Elena Anderson,Mechanical Keyboard,Electronics,1,$149.00,Completed,imported
+IF-102193,2026-08-25,Aisha Hall,Noise-Cancelling Headphones,Electronics,1,$237.15,Completed,imported
+IF-102194,2026-08-25,Daniel Taylor,Fragrance Discovery Set,Beauty,1,$65.00,Completed,imported
+IF-102195,2026-08-25,Lucas Adams,Yoga Mat Pro,Sports,2,$122.40,Completed,imported
+IF-102196,2026-08-26,Hiroshi Nguyen,Daily SPF 50,Beauty,3,$66.30,Completed,imported
+IF-102197,2026-08-26,Ethan Mitchell,Vitamin C Serum,Beauty,1,$38.00,Completed,imported
+IF-102198,2026-08-26,Hannah Brown,"27"" 4K Monitor",Electronics,1,$296.65,Completed,imported
+IF-102199,2026-08-26,Sophia Phillips,Vitamin C Serum,Beauty,1,$38.00,Completed,imported
+IF-102200,2026-08-27,Mateo Wilson,Everyday Chinos,Apparel,1,$57.80,Completed,imported
+IF-102201,2026-08-27,Sofia Brown,Waterproof Shell Jacket,Apparel,1,$189.00,Completed,imported
+IF-102202,2026-08-27,Elena Mitchell,Ceramic Pour-Over Set,Home & Living,3,$162.00,Completed,imported
+IF-102203,2026-08-28,Fatima Martinez,"27"" 4K Monitor",Electronics,1,$349.00,Completed,imported
+IF-102204,2026-08-28,Mateo Martin,Everyday Chinos,Apparel,1,$57.80,Completed,imported
+IF-102205,2026-08-28,Mason Johnson,Design Systems in Practice,Books,2,$76.00,Cancelled,imported
+IF-102206,2026-08-28,Ava Martin,Everyday Chinos,Apparel,2,$136.00,Completed,imported
+IF-102207,2026-08-29,Aisha Allen,Vitamin C Serum,Beauty,1,$38.00,Completed,imported
+IF-102208,2026-08-29,Isabella Chen,Vitamin C Serum,Beauty,2,$76.00,Completed,imported
+IF-102209,2026-08-29,Leo Jackson,Ceramic Pour-Over Set,Home & Living,2,$91.80,Completed,imported
+IF-102210,2026-08-30,James Lopez,The Analytics Playbook,Books,1,$35.00,Completed,imported
+IF-102211,2026-08-30,Olivia Brown,Linen Duvet Cover,Home & Living,1,$139.00,Completed,imported
+IF-900001,2026-13-45,Jane Doe,Desk Lamp,Home & Living,1,$49.00,Completed,bad date
+IF-900002,2026-11-10,,Desk Lamp,Home & Living,1,$49.00,Completed,missing customer
+IF-900003,2026-11-10,John Roe,Desk Lamp,Home & Living,1,abc,Completed,bad amount
+IF-900004,2026-11-10,John Roe,Desk Lamp,Home & Living,1,$49.00,Lost in space,unknown status
+IF-102172,2026-08-18,Ravi Davis,Linen Duvet Cover,Home & Living,1,139.00,Completed,duplicate id
